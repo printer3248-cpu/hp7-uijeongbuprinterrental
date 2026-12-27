@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://uijeongbuprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:a752353763df5ec9a21884599e62ecd1790e7b8627ae5d05afb99797ad640ecf:tFsbpNcZkEJRqRenoF3lVg==
